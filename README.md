@@ -30,10 +30,7 @@ Teach HTML, CSS, JavaScript and React Native, and mentor students in JavaScript,
 **Freelance Web Developer** &nbsp;·&nbsp; 2020 – 2023<br>
 Built websites and apps for clients, including an e-commerce application.
 
-## Featured projects
-
-| Project | What it solves | Built with |
-|---|---|---|
+---|---|---|
 | [image-upload-kit](https://github.com/MoElsherbiny/image-upload-kit) | One toolkit for uploading, optimizing and displaying images: AVIF/WebP conversion, size guarding, BlurHash placeholders and pluggable storage. [Live studio](https://upload-kit.buildwithsherbo.com) | TypeScript, React, Node, Sharp, S3/R2/Supabase |
 | [image-upload-kit-studio](https://github.com/MoElsherbiny/image-upload-kit-studio) | An interactive studio and Sharp optimization playground for image-upload-kit, so you can try settings and see the code they produce. | TypeScript, Sharp |
 | [VidScribe](https://github.com/MoElsherbiny/VidScribe) | Turns video audio into timestamped English and Arabic subtitles (SRT). | Python, speech recognition |
