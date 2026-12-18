@@ -13,12 +13,12 @@
 
 ---
 
-I'm a senior full-stack engineer with 5+ years of building production web apps, since 2020. I focus on high-performance React and Next.js applications, microfrontend architecture, and 3D and map-based experiences on the web, much of it for real estate developers. I lead technical direction on my team, and I've mentored more than 500 developers as an instructor.
+I'm a Senior Software Engineer and Tech Lead at Imagine Global, where I set the technical direction for my team. I've built production web apps since 2020, with a focus on high-performance React and Next.js applications, microfrontend architecture, and 3D and map-based experiences on the web, much of it for real estate developers. I've also mentored more than 500 developers as an instructor.
 
 ## Experience
 
-**Senior Software Engineer · Imagine Global** &nbsp;·&nbsp; Jul 2026 – present<br>
-Lead technical direction and architecture and mentor engineers. I build bilingual Arabic/English platforms: a corporate site with a custom CMS, real estate showcases with Three.js, an interactive mall viewer, and offline-capable PWAs that share one engine.
+**Senior Software Engineer · Tech Lead · Imagine Global** &nbsp;·&nbsp; Jul 2026 – present<br>
+I set technical direction and architecture for my team and mentor its engineers. We build bilingual Arabic/English platforms: a corporate site with a custom CMS, real estate showcases with Three.js, an interactive mall viewer, and offline-capable PWAs that share one engine.
 
 **Lead Developer · ANIMATICS** &nbsp;·&nbsp; 2024 – 2026<br>
 Led a real estate platform that combines interactive maps (Leaflet, OpenStreetMap) with 3D building visualization (Three.js).
